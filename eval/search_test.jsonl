@@ -1,0 +1,50 @@
+{"row": "0045", "question": "shares the government bought to rescue the bank during a crisis"}
+{"row": "0050", "question": "ordinary share capital that currently fails the CET1 conditions"}
+{"row": "0090", "question": "the bank's own ordinary shares held through an intermediary entity"}
+{"row": "0091", "question": "exposure to our own ordinary shares created through derivatives"}
+{"row": "0092", "question": "a contract that forces the bank to buy back its own ordinary shares"}
+{"row": "0160", "question": "this year's net profit belonging to the parent company's shareholders, as shown in the income statement"}
+{"row": "0170", "question": "interim profit that has not been audited and dividends we expect to pay from it"}
+{"row": "0180", "question": "unrealised gains recorded in accumulated OCI"}
+{"row": "0200", "question": "other disclosed reserves that are not retained earnings or accumulated OCI"}
+{"row": "0210", "question": "money the bank has set aside to cover the general risks of banking"}
+{"row": "0220", "question": "old capital instruments still counted as CET1 under grandfathering"}
+{"row": "0240", "question": "transitional change to minority interests taken from CA5"}
+{"row": "0260", "question": "gain on sale from expected future margin income on securitised loans"}
+{"row": "0270", "question": "reserve for gains and losses on cash flow hedges"}
+{"row": "0280", "question": "gain on the bank's own bonds held at fair value because its own credit quality got worse"}
+{"row": "0285", "question": "fair value change on derivative liabilities caused by the bank's own credit risk"}
+{"row": "0320", "question": "goodwill built into the value of a significant investment in another firm"}
+{"row": "0330", "question": "deferred tax liability that would disappear if goodwill were written off"}
+{"row": "0360", "question": "deferred tax liability linked to software and other non-goodwill intangibles"}
+{"row": "0370", "question": "deferred tax asset from tax losses carried forward that depends on future profits"}
+{"row": "0380", "question": "expected losses on IRB exposures are higher than the provisions held"}
+{"row": "0410", "question": "deferred tax liability tied to the pension fund surplus"}
+{"row": "0420", "question": "pension surplus the bank can use freely, with the regulator's permission"}
+{"row": "0430", "question": "two banks holding each other's ordinary shares to make their capital look bigger"}
+{"row": "0440", "question": "AT1 deductions were larger than AT1 capital, so the remainder is taken off CET1"}
+{"row": "0450", "question": "a 15% stake in a non-financial company that we chose to deduct instead of risk weighting at 1250%"}
+{"row": "0460", "question": "securitisation position deducted from CET1 instead of a 1250% risk weight"}
+{"row": "0470", "question": "we paid for securities that were not delivered, and chose to deduct the exposure"}
+{"row": "0471", "question": "basket position where the IRB risk weight cannot be determined"}
+{"row": "0472", "question": "equity exposure under the internal models approach, deducted instead of risk weighted"}
+{"row": "0480", "question": "small, non-significant holdings of ordinary shares in other banks"}
+{"row": "0490", "question": "deferred tax assets from temporary differences above the threshold"}
+{"row": "0500", "question": "ordinary shares in an insurance company where we have a significant investment"}
+{"row": "0513", "question": "not enough provisions held against non-performing loans"}
+{"row": "0515", "question": "future tax charges on CET1 items not already counted elsewhere"}
+{"row": "0560", "question": "AT1 instruments that currently fail the eligibility conditions"}
+{"row": "0571", "question": "amount paid above face value on Additional Tier 1 instruments"}
+{"row": "0590", "question": "our own AT1 bonds held directly by a group company"}
+{"row": "0622", "question": "an obligation to buy back our own Additional Tier 1 instruments"}
+{"row": "0670", "question": "AT1 capital issued by a subsidiary that counts in the consolidated group"}
+{"row": "0700", "question": "AT1 bonds of other banks where we do not have a significant investment"}
+{"row": "0710", "question": "AT1 bonds of a bank in which we have a significant investment"}
+{"row": "0780", "question": "Tier 2 bonds that currently fail the eligibility conditions"}
+{"row": "0791", "question": "premium received on Tier 2 notes above their face value"}
+{"row": "0810", "question": "our own Tier 2 notes held directly by the group"}
+{"row": "0890", "question": "Tier 2 capital issued by a subsidiary and recognised in the consolidated group"}
+{"row": "0910", "question": "provisions above expected losses for an IRB bank that count as Tier 2"}
+{"row": "0930", "question": "Tier 2 instruments that two banks hold in each other to inflate own funds"}
+{"row": "0940", "question": "subordinated Tier 2 debt of other banks where our holding is not significant"}
+{"row": "0950", "question": "Tier 2 debt of a bank in which we have a significant investment"}

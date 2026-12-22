@@ -1,0 +1,16 @@
+# Secrets
+.env
+*.env
+
+# Bank of England documents and anything containing their text (see README)
+data/*
+!data/source/
+data/source/*
+!data/source/.gitkeep
+reports/
+
+# Generated
+.venv/
+__pycache__/
+.pytest_cache/
+eval/partial_*.json

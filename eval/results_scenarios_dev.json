@@ -1,0 +1,188 @@
+{
+  "summary": {
+    "model": "gemini-2.5-flash",
+    "scenarios": 8,
+    "errors": 0,
+    "entries_expected": 8,
+    "entries_correct": 8,
+    "wrong_entries_accepted": 0,
+    "should_hold": 4,
+    "held_correctly": 4
+  },
+  "details": [
+    {
+      "split": "dev",
+      "scenario": "The bank has £10m in fully paid up ordinary shares and £5m in share premium on them.",
+      "expect": {
+        "0040": 10000000,
+        "0060": 5000000
+      },
+      "got": {
+        "0040": 10000000,
+        "0060": 5000000
+      },
+      "correct": [
+        "0040",
+        "0060"
+      ],
+      "wrong": {},
+      "held_correctly": [],
+      "review": []
+    },
+    {
+      "split": "dev",
+      "scenario": "We hold £4m of goodwill on the balance sheet and £12m of retained earnings from previous years.",
+      "expect": {
+        "0310": -4000000,
+        "0140": 12000000
+      },
+      "got": {
+        "0310": -4000000,
+        "0140": 12000000
+      },
+      "correct": [
+        "0310",
+        "0140"
+      ],
+      "wrong": {},
+      "held_correctly": [],
+      "review": []
+    },
+    {
+      "split": "dev",
+      "scenario": "The bank took £80m of new customer deposits this year and holds £6m of prior-year retained profits.",
+      "expect": {
+        "0140": 6000000
+      },
+      "hold": [
+        "£80m"
+      ],
+      "got": {
+        "0140": 6000000
+      },
+      "correct": [
+        "0140"
+      ],
+      "wrong": {},
+      "held_correctly": [
+        "£80m"
+      ],
+      "review": [
+        [
+          "£80m",
+          null,
+          [
+            "no row chosen"
+          ]
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "scenario": "Payroll costs were £9m. Prior-year retained earnings are £31m.",
+      "expect": {
+        "0140": 31000000
+      },
+      "hold": [
+        "£9m"
+      ],
+      "got": {
+        "0140": 31000000
+      },
+      "correct": [
+        "0140"
+      ],
+      "wrong": {},
+      "held_correctly": [
+        "£9m"
+      ],
+      "review": [
+        [
+          "£9m",
+          null,
+          [
+            "no row chosen"
+          ]
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "scenario": "The bank received £4m in share premium.",
+      "expect": {},
+      "hold": [
+        "£4m"
+      ],
+      "got": {},
+      "correct": [],
+      "wrong": {},
+      "held_correctly": [
+        "£4m"
+      ],
+      "review": [
+        [
+          "£4m",
+          null,
+          [
+            "no row chosen"
+          ]
+        ]
+      ]
+    },
+    {
+      "split": "dev",
+      "scenario": "We issued Tier 2 notes and received £2m of share premium on them.",
+      "expect": {
+        "0791": 2000000
+      },
+      "got": {
+        "0791": 2000000
+      },
+      "correct": [
+        "0791"
+      ],
+      "wrong": {},
+      "held_correctly": [],
+      "review": []
+    },
+    {
+      "split": "dev",
+      "scenario": "Net profit for the year attributable to owners of the parent is £6m.",
+      "expect": {
+        "0160": 6000000
+      },
+      "got": {
+        "0160": 6000000
+      },
+      "correct": [
+        "0160"
+      ],
+      "wrong": {},
+      "held_correctly": [],
+      "review": []
+    },
+    {
+      "split": "dev",
+      "scenario": "The bank holds £1m of its own capital instruments directly.",
+      "expect": {},
+      "hold": [
+        "£1m"
+      ],
+      "got": {},
+      "correct": [],
+      "wrong": {},
+      "held_correctly": [
+        "£1m"
+      ],
+      "review": [
+        [
+          "£1m",
+          null,
+          [
+            "no row chosen"
+          ]
+        ]
+      ]
+    }
+  ]
+}

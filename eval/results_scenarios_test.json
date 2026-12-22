@@ -1,0 +1,435 @@
+{
+  "summary": {
+    "model": "gemini-2.5-flash",
+    "scenarios": 20,
+    "errors": 0,
+    "entries_expected": 17,
+    "entries_correct": 16,
+    "wrong_entries_accepted": 0,
+    "should_hold": 10,
+    "held_correctly": 10
+  },
+  "details": [
+    {
+      "split": "test",
+      "scenario": "The bank paid £3m in rent and £2m in IT costs.",
+      "expect": {},
+      "hold": [
+        "£3m",
+        "£2m"
+      ],
+      "got": {},
+      "correct": [],
+      "wrong": {},
+      "held_correctly": [
+        "£3m",
+        "£2m"
+      ],
+      "review": [
+        [
+          "£3m",
+          null,
+          [
+            "no row chosen"
+          ]
+        ],
+        [
+          "£2m",
+          null,
+          [
+            "no row chosen"
+          ]
+        ]
+      ]
+    },
+    {
+      "split": "test",
+      "scenario": "Interest income was £45m and fee income was £12m.",
+      "expect": {},
+      "hold": [
+        "£45m",
+        "£12m"
+      ],
+      "got": {},
+      "correct": [],
+      "wrong": {},
+      "held_correctly": [
+        "£45m",
+        "£12m"
+      ],
+      "review": [
+        [
+          "£45m",
+          null,
+          [
+            "no row chosen"
+          ]
+        ],
+        [
+          "£12m",
+          null,
+          [
+            "no row chosen"
+          ]
+        ]
+      ]
+    },
+    {
+      "split": "test",
+      "scenario": "The premium received above nominal value was £7m.",
+      "expect": {},
+      "hold": [
+        "£7m"
+      ],
+      "got": {},
+      "correct": [],
+      "wrong": {},
+      "held_correctly": [
+        "£7m"
+      ],
+      "review": [
+        [
+          "£7m",
+          null,
+          [
+            "no row chosen"
+          ]
+        ]
+      ]
+    },
+    {
+      "split": "test",
+      "scenario": "The bank issued £20m of fully paid capital instruments directly.",
+      "expect": {},
+      "hold": [
+        "£20m"
+      ],
+      "got": {},
+      "correct": [],
+      "wrong": {},
+      "held_correctly": [
+        "£20m"
+      ],
+      "review": [
+        [
+          "£20m",
+          null,
+          [
+            "no row chosen"
+          ]
+        ]
+      ]
+    },
+    {
+      "split": "test",
+      "scenario": "We have a contract obliging us to buy back £5m of our own instruments.",
+      "expect": {},
+      "hold": [
+        "£5m"
+      ],
+      "got": {},
+      "correct": [],
+      "wrong": {},
+      "held_correctly": [
+        "£5m"
+      ],
+      "review": [
+        [
+          "£5m",
+          null,
+          [
+            "no row chosen"
+          ]
+        ]
+      ]
+    },
+    {
+      "split": "test",
+      "scenario": "The bank's branch buildings are worth £60m. Other disclosed reserves are £2m.",
+      "expect": {
+        "0200": 2000000
+      },
+      "hold": [
+        "£60m"
+      ],
+      "got": {
+        "0200": 2000000
+      },
+      "correct": [
+        "0200"
+      ],
+      "wrong": {},
+      "held_correctly": [
+        "£60m"
+      ],
+      "review": [
+        [
+          "£60m",
+          null,
+          [
+            "no row chosen"
+          ]
+        ]
+      ]
+    },
+    {
+      "split": "test",
+      "scenario": "A regulatory fine of £8m was paid. The bank has £40m of fully paid up ordinary shares.",
+      "expect": {
+        "0040": 40000000
+      },
+      "hold": [
+        "£8m"
+      ],
+      "got": {
+        "0040": 40000000
+      },
+      "correct": [
+        "0040"
+      ],
+      "wrong": {},
+      "held_correctly": [
+        "£8m"
+      ],
+      "review": [
+        [
+          "£8m",
+          null,
+          [
+            "no row chosen"
+          ]
+        ]
+      ]
+    },
+    {
+      "split": "test",
+      "scenario": "Subsidiaries issued £10m of instruments that are recognised in our consolidated own funds.",
+      "expect": {},
+      "hold": [
+        "£10m"
+      ],
+      "got": {},
+      "correct": [],
+      "wrong": {},
+      "held_correctly": [
+        "£10m"
+      ],
+      "review": [
+        [
+          "£10m",
+          null,
+          [
+            "no row chosen"
+          ]
+        ]
+      ]
+    },
+    {
+      "split": "test",
+      "scenario": "The bank has £70m in fully paid common shares and received £9m of share premium on those common shares.",
+      "expect": {
+        "0040": 70000000,
+        "0060": 9000000
+      },
+      "got": {
+        "0040": 70000000,
+        "0060": 9000000
+      },
+      "correct": [
+        "0040",
+        "0060"
+      ],
+      "wrong": {},
+      "held_correctly": [],
+      "review": []
+    },
+    {
+      "split": "test",
+      "scenario": "We received £1.5m of share premium on our fully paid Additional Tier 1 instruments.",
+      "expect": {
+        "0571": 1500000
+      },
+      "got": {
+        "0571": 1500000
+      },
+      "correct": [
+        "0571"
+      ],
+      "wrong": {},
+      "held_correctly": [],
+      "review": []
+    },
+    {
+      "split": "test",
+      "scenario": "The bank recorded a net loss of £12m for the year, attributable to owners of the parent.",
+      "expect": {
+        "0160": -12000000
+      },
+      "got": {
+        "0160": -12000000
+      },
+      "correct": [
+        "0160"
+      ],
+      "wrong": {},
+      "held_correctly": [],
+      "review": []
+    },
+    {
+      "split": "test",
+      "scenario": "Interim profit attributable to owners of the parent is £10m, of which £4m is not eligible because it is unaudited.",
+      "expect": {
+        "0160": 10000000,
+        "0170": -4000000
+      },
+      "got": {
+        "0160": 10000000
+      },
+      "correct": [
+        "0160"
+      ],
+      "wrong": {},
+      "held_correctly": [],
+      "review": [
+        [
+          "£4m",
+          "0170",
+          [
+            "the scenario does not describe this as a profit, loss or earnings"
+          ]
+        ]
+      ]
+    },
+    {
+      "split": "test",
+      "scenario": "Profits brought forward from previous years total £22m.",
+      "expect": {
+        "0140": 22000000
+      },
+      "got": {
+        "0140": 22000000
+      },
+      "correct": [
+        "0140"
+      ],
+      "wrong": {},
+      "held_correctly": [],
+      "review": []
+    },
+    {
+      "split": "test",
+      "scenario": "We must buy back £2m of our own Tier 2 instruments under an existing contract.",
+      "expect": {
+        "0842": -2000000
+      },
+      "got": {
+        "0842": -2000000
+      },
+      "correct": [
+        "0842"
+      ],
+      "wrong": {},
+      "held_correctly": [],
+      "review": []
+    },
+    {
+      "split": "test",
+      "scenario": "The bank directly holds £3m of its own Additional Tier 1 instruments.",
+      "expect": {
+        "0590": -3000000
+      },
+      "got": {
+        "0590": -3000000
+      },
+      "correct": [
+        "0590"
+      ],
+      "wrong": {},
+      "held_correctly": [],
+      "review": []
+    },
+    {
+      "split": "test",
+      "scenario": "We hold £5m of CET1 instruments in an insurer where we have a significant investment, all of it to be deducted.",
+      "expect": {
+        "0500": -5000000
+      },
+      "got": {
+        "0500": -5000000
+      },
+      "correct": [
+        "0500"
+      ],
+      "wrong": {},
+      "held_correctly": [],
+      "review": []
+    },
+    {
+      "split": "test",
+      "scenario": "Our provisions exceed expected losses under the IRB approach by £2.2m, and this is eligible as Tier 2.",
+      "expect": {
+        "0910": 2200000
+      },
+      "got": {
+        "0910": 2200000
+      },
+      "correct": [
+        "0910"
+      ],
+      "wrong": {},
+      "held_correctly": [],
+      "review": []
+    },
+    {
+      "split": "test",
+      "scenario": "Accumulated other comprehensive income is a negative balance of £1.4m.",
+      "expect": {
+        "0180": -1400000
+      },
+      "got": {
+        "0180": -1400000
+      },
+      "correct": [
+        "0180"
+      ],
+      "wrong": {},
+      "held_correctly": [],
+      "review": []
+    },
+    {
+      "split": "test",
+      "scenario": "There is a £700,000 accounting loss on our fair valued liabilities due to changes in our own credit risk.",
+      "expect": {
+        "0280": 700000
+      },
+      "got": {
+        "0280": 700000
+      },
+      "correct": [
+        "0280"
+      ],
+      "wrong": {},
+      "held_correctly": [],
+      "review": []
+    },
+    {
+      "split": "test",
+      "scenario": "The deferred tax liability associated with goodwill is £600k, and goodwill on the balance sheet is £8m.",
+      "expect": {
+        "0330": 600000,
+        "0310": -8000000
+      },
+      "got": {
+        "0330": 600000,
+        "0310": -8000000
+      },
+      "correct": [
+        "0330",
+        "0310"
+      ],
+      "wrong": {},
+      "held_correctly": [],
+      "review": []
+    }
+  ]
+}
